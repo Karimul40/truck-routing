@@ -2,6 +2,10 @@
 
 A full-stack **React + Django** web application that helps truck drivers choose the safest route based on **weather conditions, load weight, and travel time**.
 
+- **Live Hosted App:** https://spotter-truck-routing-gilt.vercel.app
+- **Live Django API:** https://spotter-truck-routing-api-viry.onrender.com/api/health/
+- **GitHub Repository:** https://github.com/Karimul40/truck-routing
+
 ---
 
 ## Features
